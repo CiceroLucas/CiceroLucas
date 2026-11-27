@@ -5,7 +5,7 @@
 ![Contador de visitas do perfil](https://komarev.com/ghpvc/?username=CiceroLucas&color=006bed)
 ---
 
-## 🌐 Connect with me
+## Connect with me
 
 <p align="center">
   <a href="https://www.instagram.com/lucassousa2099/" target="_blank"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" height="32" alt="Instagram"></a>&nbsp;&nbsp;
@@ -13,13 +13,14 @@
   <a href="mailto:dev.lucassousabs@gmail.com" target="_blank"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Gmail"></a>
 </p>
 
-## 👨‍💻 About Me
+## About Me
 
-Hey! I'm Lucas 👋  
+<img src="https://img.shields.io/static/v1?label=Overview&message=Lucas%20Sousa&color=60a5fa&style=for-the-badge&logo=GitHub" alt="[Static GitHub](https://github.com/CiceroLucas)">
+
 
 I'm a developer focused on building **high-performance**, **scalable**, and **maintainable backend applications**.
 
-💡 I enjoy transforming ideas into real-world solutions using clean architecture and best practices.
+I enjoy transforming ideas into real-world solutions using clean architecture and best practices.
 
 - 🔧 Experience in Systems Development  
 - ⚙️ Strong focus on backend engineering  
@@ -27,7 +28,7 @@ I'm a developer focused on building **high-performance**, **scalable**, and **ma
 
 ---
 
-## 🚀 Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -60,7 +61,7 @@ I'm a developer focused on building **high-performance**, **scalable**, and **ma
 
 ---
 
-## 📚 Currently Learning
+## Currently Learning
 
 - ![Golang](https://img.shields.io/badge/-Golang-333333?style=flat&logo=go)
 - ![PHP](https://img.shields.io/badge/-PHP-333333?style=flat&logo=php)
